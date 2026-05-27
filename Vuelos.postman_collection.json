@@ -1,0 +1,197 @@
+{
+  "info": {
+    "_postman_id": "5c7d3b64-a196-4b7e-a341-f1e46a6aa570",
+    "name": "Vuelos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50527472",
+    "_collection_link": "https://go.postman.co/collection/50527472-5c7d3b64-a196-4b7e-a341-f1e46a6aa570?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "CrearVuelo",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "   {\r\n        \"codigo\": \"AA-301\",\r\n        \"precioBoleto\": 155.5,\r\n        \"asientosDisponibles\": 2\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vuelos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vuelos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ListarVuelos",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigo\": \"AA-101\",\r\n  \"precioBoleto\": 350.50,\r\n  \"asientosDisponibles\": 20\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vuelos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vuelos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "buscarID",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigo\": \"AA-101\",\r\n  \"precioBoleto\": 350.50,\r\n  \"asientosDisponibles\": 20\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vuelos/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vuelos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ActualizarVuelo",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n    {\r\n        \"id\": 1,\r\n        \"codigo\": \"AA-101\",\r\n        \"precioBoleto\": 120.5,\r\n        \"asientosDisponibles\": 19\r\n    }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vuelos/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vuelos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EliminarVuelo",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n    {\r\n        \"id\": 1,\r\n        \"codigo\": \"AA-101\",\r\n        \"precioBoleto\": 120.5,\r\n        \"asientosDisponibles\": 19\r\n    }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vuelos/23",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vuelos",
+            "23"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AsintosVuelo",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"codigo\": \"AA-101\",\r\n  \"precioBoleto\": 350.50,\r\n  \"asientosDisponibles\": 20\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/vuelos/asientos/5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "vuelos",
+            "asientos",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
